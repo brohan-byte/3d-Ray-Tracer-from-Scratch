@@ -15,4 +15,5 @@ Some of the physics/features include:
 
 
 Here is an example output image:
+![Alt text](image.png)
 
